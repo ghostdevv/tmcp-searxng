@@ -4,7 +4,7 @@
 	"version": "0.1.0",
 	"type": "module",
 	"scripts": {
-		"lint": "prettier --check . && oxlint --type-aware && tsc --noEmit",
+		"check": "prettier --check . && oxlint --type-aware && tsc --noEmit",
 		"fix": "prettier --write . && oxlint --type-aware --fix",
 		"start": "node --env-file-if-exists=.env src/index.ts",
 		"dev": "node --env-file-if-exists=.env --watch src/index.ts"
