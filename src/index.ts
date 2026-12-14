@@ -24,7 +24,7 @@ server.tool(searchTool);
 
 type Command = 'serve' | 'stdio';
 
-function args() {
+function args(): { command: Command } {
 	const args = parseArgs({
 		args: process.argv.slice(2),
 		allowPositionals: true,
@@ -38,7 +38,7 @@ function args() {
 		process.exit(1);
 	}
 
-	return { command: command as Command };
+	return { command };
 }
 
 const { command } = args();

@@ -35,7 +35,7 @@ export const searchTool = defineTool(
 				'User-Agent':
 					'tmcp-searxng (+https://github.com/ghostdevv/tmcp-searxng)',
 			},
-			params: {
+			query: {
 				format: 'json',
 				time_range,
 				q,
